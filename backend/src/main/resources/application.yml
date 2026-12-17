@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: taskflow-api
+  datasource:
+    # In-memory H2 keeps the demo zero-cost and disposable. Swap the URL and
+    # driver for PostgreSQL and nothing else in the code changes, because the
+    # persistence layer is plain JPA.
+    url: ${DB_URL:jdbc:h2:mem:taskflow;DB_CLOSE_DELAY=-1}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+  h2:
+    console:
+      enabled: false
+
+app:
+  jwt:
+    # Override in any real deployment: JWT_SECRET must be at least 32 bytes.
+    secret: ${JWT_SECRET:local-development-secret-key-please-change-1234}
+    ttl-minutes: ${JWT_TTL_MINUTES:720}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:4173}
+  seed:
+    enabled: ${SEED_DEMO_DATA:true}
+
+server:
+  port: ${PORT:8080}
+
+logging:
+  level:
+    org.hibernate.SQL: warn

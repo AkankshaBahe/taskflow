@@ -1,0 +1,17 @@
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local env
+.env
+.env.local
