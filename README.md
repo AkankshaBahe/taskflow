@@ -4,6 +4,9 @@ A small task tracker: projects, a three-column board, and per-user sign-in.
 
 **Live demo:** https://akankshabahe.github.io/taskflow/
 **API:** https://taskflow-m8io.onrender.com
+
+**First load:** free hosting sleeps after a quiet spell, so the first visit can take up to a minute. After that it is quick.
+
 **Demo account:** `demo@taskflow.dev` / `demo1234`
 
 ![The board](docs/images/board.png)
